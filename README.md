@@ -23,6 +23,7 @@ This is where traces, spans, and service maps come into the picture. They help t
 * [What Is a Service Map?](./#what-is-a-service-map)
 * [How Traces, Spans, and Service Maps Work Together?](./#how-traces-spans-and-service-maps-work-together)
 * [Conclusion](./#conclusion)
+* [About the Author](./#about-the-author)
 
 ### What is a Trace?
 
